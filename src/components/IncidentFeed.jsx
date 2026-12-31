@@ -65,7 +65,7 @@ export default function IncidentFeed({
         {/* Search Bar */}
         <div className="relative mb-2.5">
           <Search className="w-3.5 h-3.5 absolute left-3 top-2.5 text-slate-500" />
-          <input
+          <input aria-label="Search incidents by title, location, or incident ID"
             type="text"
             placeholder="Search incident, location, hazard..."
             value={searchQuery}
