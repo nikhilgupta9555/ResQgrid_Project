@@ -127,7 +127,7 @@ export default function Navbar({
           </button>
 
           {/* Offline/Online Simulation Toggle */}
-          <button
+          <button aria-label={isOffline ? "Switch to cloud sync" : "Switch to offline mesh"}
             onClick={() => setIsOffline(!isOffline)}
             className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg border text-xs font-mono font-medium transition-all ${
               isOffline
