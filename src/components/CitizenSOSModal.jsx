@@ -356,7 +356,7 @@ export default function CitizenSOSModal({
 
         {/* Modal Footer Buttons */}
         <div className="px-6 py-4 border-t border-slate-800 bg-slate-950/80 flex items-center justify-end space-x-3">
-          <button
+          <button aria-label="Cancel citizen distress beacon"
             onClick={onClose}
             className="px-4 py-2 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition-colors"
           >
