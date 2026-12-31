@@ -288,7 +288,7 @@ export default function CitizenSOSModal({
                 </label>
 
                 <label className="flex items-center space-x-2 text-slate-300 cursor-pointer">
-                  <input
+                  <input aria-label="Elderly or wheelchair-bound individuals are present"
                     type="checkbox"
                     checked={hasElderly}
                     onChange={e => setHasElderly(e.target.checked)}
