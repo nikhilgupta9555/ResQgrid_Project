@@ -298,7 +298,7 @@ export default function CitizenSOSModal({
                 </label>
 
                 <label className="flex items-center space-x-2 text-slate-300 cursor-pointer">
-                  <input
+                  <input aria-label="Critical medical emergency or oxygen risk"
                     type="checkbox"
                     checked={medicalUrgent}
                     onChange={e => setMedicalUrgent(e.target.checked)}
