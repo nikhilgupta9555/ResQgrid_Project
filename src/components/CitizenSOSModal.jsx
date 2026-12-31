@@ -235,7 +235,7 @@ export default function CitizenSOSModal({
               <label className="flex items-center justify-center gap-2 py-2 px-3 rounded-lg border border-dashed border-slate-700 bg-slate-950/40 hover:bg-slate-800 text-slate-300 text-xs cursor-pointer transition-colors">
                 <Upload className="w-4 h-4 text-slate-400" />
                 <span>Upload Custom Disaster Photo</span>
-                <input
+                <input aria-label="Upload a custom disaster photo"
                   type="file"
                   accept="image/*"
                   onChange={handlePhotoUpload}
