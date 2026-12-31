@@ -149,7 +149,7 @@ export default function Navbar({
           </button>
 
           {/* Direct Citizen SOS Trigger */}
-          <button
+          <button aria-label="Open citizen distress beacon"
             onClick={openCitizenModal}
             className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-bold text-xs shadow-lg shadow-red-950/50 border border-red-400/30 transition-all hover:scale-105 active:scale-95"
           >
