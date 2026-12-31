@@ -308,7 +308,7 @@ export default function CitizenSOSModal({
                 </label>
               </div>
 
-              <button
+              <button aria-label="Run automated AI triage analysis"
                 type="button"
                 onClick={handleRunAIAnalysis}
                 disabled={isAnalyzing}
