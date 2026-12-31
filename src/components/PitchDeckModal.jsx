@@ -268,7 +268,7 @@ export default function PitchDeckModal({ isOpen, onClose }) {
             </span>
           </div>
 
-          <button
+          <button aria-label="Close judge pitch deck"
             onClick={onClose}
             className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
           >
