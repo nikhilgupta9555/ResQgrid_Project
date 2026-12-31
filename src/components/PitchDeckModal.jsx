@@ -305,7 +305,7 @@ export default function PitchDeckModal({ isOpen, onClose }) {
           </div>
 
           <div className="flex items-center space-x-3">
-            <button
+            <button aria-label="Go to next pitch deck slide"
               onClick={() => setCurrentSlide(prev => Math.max(prev - 1, 0))}
               disabled={currentSlide === 0}
               className="px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-300 disabled:opacity-30 disabled:pointer-events-none flex items-center gap-1 transition-all"
