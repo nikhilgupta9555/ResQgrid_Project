@@ -266,7 +266,7 @@ export default function CitizenSOSModal({
                   <span>Inundation / Water Level:</span>
                   <span className="text-blue-400 font-bold">{waterLevelNum} Feet</span>
                 </div>
-                <input
+                <input aria-label="Inundation or water level in feet"
                   type="range"
                   min="0"
                   max="12"
