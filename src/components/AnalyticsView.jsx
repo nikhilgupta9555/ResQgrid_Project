@@ -54,7 +54,7 @@ export default function AnalyticsView({
           >
             ← Back to Command Map
           </button>
-          <button
+          <button aria-label="Return to command room"
             onClick={handlePrintReport}
             className="flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-bold bg-cyan-500 hover:bg-cyan-400 text-slate-950 shadow-lg shadow-cyan-900/30 transition-all"
           >
