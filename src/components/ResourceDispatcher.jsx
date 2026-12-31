@@ -84,7 +84,7 @@ export default function ResourceDispatcher({
               </h2>
             </div>
           </div>
-          <button
+          <button aria-label="Close tactical fleet dispatcher"
             onClick={onClose}
             className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
           >
