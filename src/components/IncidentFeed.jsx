@@ -52,7 +52,7 @@ export default function IncidentFeed({
           </div>
 
           {/* Quick Demo Simulator Button */}
-          <button
+          <button aria-label="Simulate an incoming distress beacon"
             onClick={onSimulateIncomingAlert}
             title="Simulate live incoming distress beacon"
             className="flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] font-semibold bg-rose-600/20 text-rose-300 border border-rose-500/40 hover:bg-rose-600/30 transition-all active:scale-95"
