@@ -96,7 +96,7 @@ export default function Navbar({
             <span>Analytics & AAR</span>
           </button>
 
-          <button
+          <button aria-label="Open judge pitch deck"
             onClick={() => openPitchDeck()}
             className="flex items-center gap-2 px-3.5 py-1.5 rounded-md text-xs font-semibold text-amber-300 bg-amber-500/10 border border-amber-500/30 hover:bg-amber-500/20 transition-all ml-1"
           >
