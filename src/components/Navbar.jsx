@@ -69,7 +69,7 @@ export default function Navbar({
 
         {/* Center: View Switchers */}
         <div className="flex items-center bg-slate-900/90 p-1 rounded-lg border border-slate-800">
-          <button
+          <button aria-label="Open command room"
             onClick={() => setActiveView('command')}
             className={`flex items-center gap-2 px-3.5 py-1.5 rounded-md text-xs font-semibold transition-all ${
               activeView === 'command'
