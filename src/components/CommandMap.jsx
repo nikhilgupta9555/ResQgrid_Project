@@ -286,7 +286,7 @@ export default function CommandMap({
               <Layers className="w-3.5 h-3.5" />
               <span>Tactical Layers</span>
             </span>
-            <button
+            <button aria-label="Toggle map layer visibility"
               onClick={resetView}
               title="Recenter Map"
               className="p-1 hover:bg-slate-800 rounded text-slate-400 hover:text-white"
