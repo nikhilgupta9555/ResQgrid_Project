@@ -84,7 +84,7 @@ export default function Navbar({
             </span>
           </button>
 
-          <button
+          <button aria-label="Open analytics and after-action report"
             onClick={() => setActiveView('analytics')}
             className={`flex items-center gap-2 px-3.5 py-1.5 rounded-md text-xs font-semibold transition-all ${
               activeView === 'analytics'
