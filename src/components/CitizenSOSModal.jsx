@@ -278,7 +278,7 @@ export default function CitizenSOSModal({
 
               <div className="pt-2 border-t border-slate-800 space-y-1.5">
                 <label className="flex items-center space-x-2 text-slate-300 cursor-pointer">
-                  <input
+                  <input aria-label="Infants or toddlers are present"
                     type="checkbox"
                     checked={hasInfants}
                     onChange={e => setHasInfants(e.target.checked)}
