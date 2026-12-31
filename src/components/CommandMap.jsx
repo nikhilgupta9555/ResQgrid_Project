@@ -306,7 +306,7 @@ export default function CommandMap({
           </label>
 
           <label className="flex items-center gap-2 px-1 text-slate-300 hover:text-white cursor-pointer select-none text-[11px]">
-            <input
+            <input aria-label="Show evacuation shelters"
               type="checkbox"
               checked={showShelters}
               onChange={e => setShowShelters(e.target.checked)}
