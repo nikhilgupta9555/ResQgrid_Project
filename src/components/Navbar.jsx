@@ -114,7 +114,7 @@ export default function Navbar({
           </div>
 
           {/* Sound Toggle */}
-          <button
+          <button aria-label={soundEnabled ? "Mute tactical audio" : "Enable tactical audio"}
             onClick={() => setSoundEnabled(!soundEnabled)}
             title={soundEnabled ? "Tactical Audio On" : "Tactical Audio Muted"}
             className={`p-2 rounded-lg border transition-all ${
