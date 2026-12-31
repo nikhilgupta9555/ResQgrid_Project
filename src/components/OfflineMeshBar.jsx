@@ -62,7 +62,7 @@ export default function OfflineMeshBar({
         </div>
 
         {isOffline ? (
-          <button
+          <button aria-label="Reconnect the tower gateway"
             onClick={() => setIsOffline(false)}
             className="flex items-center gap-1.5 px-3 py-1 rounded bg-emerald-600/30 hover:bg-emerald-600/40 text-emerald-300 border border-emerald-500/40 text-[11px] font-bold transition-colors"
           >
