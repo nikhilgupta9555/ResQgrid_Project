@@ -177,7 +177,7 @@ export default function CitizenSOSModal({
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
               {DISASTER_PRESETS.map(p => (
-                <button
+                <button aria-label={`Select ${p.label} disaster scenario preset`}
                   key={p.id}
                   onClick={() => handleSelectPreset(p)}
                   className={`p-2.5 rounded-lg text-left text-xs font-medium border transition-all ${
