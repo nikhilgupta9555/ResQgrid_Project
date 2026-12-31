@@ -314,7 +314,7 @@ export default function PitchDeckModal({ isOpen, onClose }) {
               <span>Previous</span>
             </button>
 
-            <button
+            <button aria-label="Restart pitch deck from first slide"
               onClick={() => setCurrentSlide(prev => Math.min(prev + 1, slides.length - 1))}
               disabled={currentSlide === slides.length - 1}
               className="px-4 py-1.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 text-xs font-bold disabled:opacity-30 disabled:pointer-events-none flex items-center gap-1 transition-all"
