@@ -194,7 +194,7 @@ export default function ResourceDispatcher({
             >
               Cancel
             </button>
-            <button
+            <button aria-label={`Dispatch selected response unit for ${incident.id}`}
               onClick={handleDispatch}
               className="px-5 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 text-xs font-extrabold shadow-lg shadow-cyan-900/40 flex items-center gap-1.5 transition-all active:scale-95"
             >
