@@ -86,7 +86,7 @@ export default function IncidentFeed({
           >
             ALL ({incidents.length})
           </button>
-          <button
+          <button aria-label="Show P1 critical incidents"
             onClick={() => setFilterPriority('P1')}
             className={`px-2 py-1 rounded text-[11px] font-mono font-bold transition-all flex items-center gap-1 ${
               filterPriority === 'P1'
