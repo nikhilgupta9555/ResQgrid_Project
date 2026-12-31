@@ -188,7 +188,7 @@ export default function ResourceDispatcher({
           </div>
 
           <div className="flex items-center space-x-2">
-            <button
+            <button aria-label="Cancel fleet dispatch"
               onClick={onClose}
               className="px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white"
             >
