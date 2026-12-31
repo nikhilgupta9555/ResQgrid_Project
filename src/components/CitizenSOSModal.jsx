@@ -251,7 +251,7 @@ export default function CitizenSOSModal({
                   <span>Trapped Persons Count:</span>
                   <span className="text-cyan-400 font-bold">{trappedCount} People</span>
                 </div>
-                <input
+                <input aria-label="Number of trapped persons"
                   type="range"
                   min="1"
                   max="25"
