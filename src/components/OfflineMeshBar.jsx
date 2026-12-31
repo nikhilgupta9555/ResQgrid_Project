@@ -71,7 +71,7 @@ export default function OfflineMeshBar({
           </button>
         ) : (
           offlineQueue.length > 0 && (
-            <button
+            <button aria-label="View buffered offline mesh queue"
               onClick={onSyncOfflineQueue}
               className="flex items-center gap-1.5 px-3 py-1 rounded bg-cyan-600/30 hover:bg-cyan-600/40 text-cyan-300 border border-cyan-500/40 text-[11px] font-bold animate-pulse transition-colors"
             >
