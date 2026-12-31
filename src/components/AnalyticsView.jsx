@@ -48,7 +48,7 @@ export default function AnalyticsView({
         </div>
 
         <div className="flex items-center space-x-3">
-          <button
+          <button aria-label="Print or save the after-action report"
             onClick={onBackToCommand}
             className="px-4 py-2 rounded-lg text-xs font-semibold text-slate-300 bg-slate-800 hover:bg-slate-700 transition-colors"
           >
