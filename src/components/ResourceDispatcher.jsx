@@ -177,7 +177,7 @@ export default function ResourceDispatcher({
         <div className="px-5 py-3.5 border-t border-slate-800 bg-slate-950/90 flex items-center justify-between">
           <div>
             {incident.assignedUnit && (
-              <button
+              <button aria-label={`Mark ${incident.title} as evacuated and safe`}
                 onClick={handleResolveAndRescue}
                 className="px-3 py-1.5 rounded-lg bg-emerald-600/20 text-emerald-300 border border-emerald-500/40 hover:bg-emerald-600/30 text-xs font-bold flex items-center gap-1.5 transition-all"
               >
