@@ -201,7 +201,7 @@ export default function IncidentFeed({
                       <span>{inc.assignedUnit.name.split(' ')[0]} En Route</span>
                     </span>
                   ) : (
-                    <button
+                    <button aria-label={`Dispatch fleet for ${inc.title}`}
                       onClick={(e) => {
                         e.stopPropagation();
                         onOpenDispatch(inc);
