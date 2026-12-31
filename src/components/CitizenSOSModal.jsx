@@ -158,7 +158,7 @@ export default function CitizenSOSModal({
               </p>
             </div>
           </div>
-          <button
+          <button aria-label="Close citizen distress beacon"
             onClick={onClose}
             className="p-1.5 rounded-lg bg-slate-800 text-slate-400 hover:text-white hover:bg-slate-700 transition-colors"
           >
