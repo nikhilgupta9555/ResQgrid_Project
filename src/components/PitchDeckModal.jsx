@@ -294,7 +294,7 @@ export default function PitchDeckModal({ isOpen, onClose }) {
         <div className="px-6 py-4 border-t border-slate-800 bg-slate-900/90 flex items-center justify-between">
           <div className="flex items-center space-x-1.5">
             {slides.map((_, idx) => (
-              <button
+              <button aria-label="Go to previous pitch deck slide"
                 key={idx}
                 onClick={() => setCurrentSlide(idx)}
                 className={`w-2.5 h-2.5 rounded-full transition-all ${
