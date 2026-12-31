@@ -363,7 +363,7 @@ export default function CitizenSOSModal({
             Cancel
           </button>
           
-          <button
+          <button aria-label="Transmit distress beacon now"
             onClick={handleFinalSubmit}
             className="px-6 py-2.5 rounded-lg bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white text-xs font-bold shadow-lg shadow-red-950/60 border border-red-400/40 flex items-center gap-2 transform active:scale-95 transition-all"
           >
